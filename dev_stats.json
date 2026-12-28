@@ -12,7 +12,7 @@
   "versions": 7,
   "fix_rounds": "23",
   "feedback": "59",
-  "tool_calls": "3,361",
+  "tool_calls": "3,362",
   "extra": [
     {
       "label": "个 APK 构建",
@@ -40,11 +40,11 @@
     {
       "date": "2026-12-28",
       "feedback": 36,
-      "tools": 1927
+      "tools": 1928
     }
   ],
   "feedback_raw": 59,
-  "tool_calls_raw": 3361,
+  "tool_calls_raw": 3362,
   "active_list": [
     "2026-12-27",
     "2026-12-28"
@@ -57,7 +57,7 @@
     "days": "首次需求沟通 2026-12-27 12:03 至本文件 updated 时刻",
     "active_days": "有用户真实发言的自然日数（12-27 / 12-28）",
     "code_lines": "cb/ 下 .java 辅助源码实测行数（wc -l 口径，当前 18 个文件 6,168 行；不含 smali 反编译主体）",
-    "versions": "APK 构建产物中出现过的 versionName 数量（v1.2.19 → v1.2.25，共 7 个；versionCode 96–?）",
+    "versions": "APK 构建产物中出现过的 versionName 数量（v1.2.19 → v1.2.25，共 7 个；versionCode 96–102）",
     "fix_rounds": "/workspace 中留存的 APK 构建总数（coexist-2 → coexist-24，共 23 个）",
     "feedback": "开发会话中项目期间用户真实发言条数（已剔除系统注入、任务通知、上下文压缩摘要，按前 120 字去重）",
     "tool_calls": "开发会话中项目开始后的工具调用（function_call）次数",
