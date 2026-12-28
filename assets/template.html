@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smartisan Icon · 免费开源版 · 开发数据</title>
+<style>
+  :root {
+    --paper:#f8f7f3; --ink:#353539; --muted:#8b8d91; --line:#e9e9e9;
+    --card:#ffffff; --red:#c14352; --red2:#e64040; --blue:#4a69b3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: var(--ink);
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,.012) 0 14px, rgba(0,0,0,.025) 14px 15px),
+      var(--paper);
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 34px 18px 46px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
+  header img { width: 64px; height: 64px; object-fit: contain; border-radius: 14px; }
+  h1 { margin: 0 0 5px; font-size: 26px; letter-spacing: .5px; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card {
+    background: var(--card); border-radius: 10px; padding: 20px 18px 17px;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: 0 2px 10px rgba(0,0,0,.05);
+    position: relative; overflow: hidden;
+  }
+  .card::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+    background: var(--red2);
+  }
+  .num { color: var(--ink); font-size: 38px; font-weight: 700; line-height: 1.1; }
+  .label { color: var(--muted); font-size: 14px; margin-top: 9px; }
+  .extra { margin-top: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .mini {
+    background: var(--card); border-radius: 10px; padding: 13px 15px;
+    border: 1px solid rgba(0,0,0,.07); box-shadow: 0 1px 5px rgba(0,0,0,.04);
+  }
+  .mini b { display: block; color: var(--blue); font-size: 21px; }
+  .mini span { color: var(--muted); font-size: 13px; }
+  h2 { font-size: 16px; margin: 30px 0 10px; color: var(--ink); font-weight: 700; }
+  section.box {
+    background: var(--card); border-radius: 10px; border: 1px solid rgba(0,0,0,.08);
+    box-shadow: 0 2px 10px rgba(0,0,0,.05); padding: 6px 18px 8px;
+  }
+  .chart-box { padding: 16px 18px 10px; }
+  .chart { display: flex; align-items: flex-end; gap: 26px; height: 150px; padding: 12px 6px 0; }
+  .bar-wrap { flex: 0 0 96px; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+  .bar { width: 52px; background: linear-gradient(180deg, #e64040, #c14352); border-radius: 5px 5px 0 0; min-height: 4px; }
+  .bar-val { font-size: 12px; color: var(--ink); font-weight: 600; margin-bottom: 4px; }
+  .bar-lab { font-size: 12px; color: var(--muted); margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 10px 4px; border-bottom: 0.67px solid var(--line); }
+  tr:last-child td { border-bottom: none; }
+  th { color: var(--muted); font-weight: 500; font-size: 12px; }
+  td b { font-weight: 600; }
+  .tag { display: inline-block; font-size: 11px; color: var(--red); background: #fbecec; padding: 1px 6px; border-radius: 3px; }
+  .foot {
+    display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
+    margin-top: 26px; color: var(--muted); font-size: 13px;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .refresh { color: var(--blue); background: none; border: none; font-size: 14px; cursor: pointer; padding: 4px 6px; }
+  details { margin-top: 22px; background: var(--card); border-radius: 10px; padding: 12px 18px; border: 1px solid rgba(0,0,0,.08); }
+  summary { cursor: pointer; color: var(--blue); font-size: 14px; }
+  pre { white-space: pre-wrap; color: #555; font-size: 12.5px; line-height: 1.75; margin: 10px 0 4px; }
+  .links { margin-top: 14px; font-size: 13px; color: var(--muted); }
+  .links a { margin-right: 14px; }
+  @media (max-width: 620px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .num { font-size: 30px; }
+    header img { width: 52px; height: 52px; }
+    h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="assets/icon.png" alt="Smartisan Icon">
+    <div>
+      <h1>这些数字背后的努力</h1>
+      <div class="sub">Smartisan Icon · 免费开源版 · 开发数据</div>
+    </div>
+  </header>
+
+  <div class="grid" id="grid">
+    <div class="card"><div class="num">-</div><div class="label">跨度天数</div></div>
+    <div class="card"><div class="num">-</div><div class="label">实际开发天数</div></div>
+    <div class="card"><div class="num">-</div><div class="label">行辅助源码</div></div>
+    <div class="card"><div class="num">-</div><div class="label">个版本迭代</div></div>
+    <div class="card"><div class="num">-</div><div class="label">条需求沟通</div></div>
+    <div class="card"><div class="num">-</div><div class="label">次工具调用</div></div>
+  </div>
+
+  <div class="extra" id="extra"></div>
+
+  <h2>开发节奏（每日工具调用）</h2>
+  <section class="box chart-box">
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <h2>交付版本</h2>
+  <section class="box">
+    <table>
+      <thead><tr><th>版本</th><th>versionCode</th><th>构建</th><th>时间</th><th>说明</th></tr></thead>
+      <tbody id="releases"></tbody>
+    </table>
+  </section>
+
+  <h2>历史快照</h2>
+  <section class="box">
+    <table>
+      <thead><tr><th>同步时间</th><th>辅助源码</th><th>版本迭代</th><th>需求沟通</th><th>工具调用</th></tr></thead>
+      <tbody id="history"></tbody>
+    </table>
+  </section>
+
+  <div class="foot">
+    <span>数据已同步至 <b id="updated">-</b></span>
+    <button class="refresh" onclick="load()">↻ 刷新数据</button>
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/ODDSTEP/Smartisan-original-launcher" target="_blank" rel="noopener">主项目 GitHub</a>
+    <a href="https://github.com/ODDSTEP/Smartisan-original-launcher/releases/latest" target="_blank" rel="noopener">最新 Release</a>
+    <a href="https://github.com/ODDSTEP/Smartisan-original-launcher-dev-stats" target="_blank" rel="noopener">数据仓库</a>
+    <a href="dev_stats.json" target="_blank">dev_stats.json</a>
+    <a href="CHANGELOG.md" target="_blank">开发记录</a>
+  </div>
+
+  <details>
+    <summary>统计口径</summary>
+    <pre id="caliber"></pre>
+  </details>
+</div>
+<script>
+const DEFAULT_STATS = __STATS_JSON__;
+const DEFAULT_HISTORY = __HISTORY_JSON__;
+const RELEASES = __RELEASES_JSON__;
+const CARD_LABELS = ["跨度天数", "实际开发天数", "行辅助源码", "个版本迭代", "条需求沟通", "次工具调用"];
+
+function text(el, v) { el.textContent = v == null ? '' : String(v); }
+
+function render(s, hist) {
+  const grid = document.querySelectorAll('#grid .card');
+  const cards = [
+    [String(s.days).replace(/\.0$/, ''), CARD_LABELS[0]],
+    [s.active_days, CARD_LABELS[1]],
+    [s.code_lines, CARD_LABELS[2]],
+    [s.versions, CARD_LABELS[3]],
+    [s.feedback, CARD_LABELS[4]],
+    [s.tool_calls, CARD_LABELS[5]],
+  ];
+  grid.forEach((el, i) => {
+    text(el.querySelector('.num'), cards[i][0]);
+    text(el.querySelector('.label'), cards[i][1]);
+  });
+
+  const extra = document.getElementById('extra');
+  extra.innerHTML = '';
+  (s.extra || []).forEach(e => {
+    const d = document.createElement('div');
+    d.className = 'mini';
+    const b = document.createElement('b'); text(b, e.value);
+    const sp = document.createElement('span'); text(sp, e.label);
+    d.appendChild(b); d.appendChild(sp); extra.appendChild(d);
+  });
+
+  const chart = document.getElementById('chart');
+  if (chart) {
+    chart.innerHTML = '';
+    const daily = s.daily || [];
+    const max = Math.max(1, ...daily.map(d => d.tools || 0));
+    daily.forEach(d => {
+      const wrap = document.createElement('div');
+      wrap.className = 'bar-wrap';
+      const val = document.createElement('div'); val.className = 'bar-val'; text(val, d.tools);
+      const bar = document.createElement('div'); bar.className = 'bar'; bar.style.height = Math.round(12 + 96 * (d.tools || 0) / max) + 'px';
+      const lab = document.createElement('div'); lab.className = 'bar-lab'; text(lab, d.date + ' · 需求 ' + d.feedback);
+      wrap.appendChild(val); wrap.appendChild(bar); wrap.appendChild(lab);
+      chart.appendChild(wrap);
+    });
+  }
+
+  const rel = document.getElementById('releases');
+  if (rel) {
+    rel.innerHTML = '';
+    (RELEASES || []).slice().sort((a, b) => (b.time || '').localeCompare(a.time || '') || (b.build || 0) - (a.build || 0)).forEach(r => {
+      const tr = document.createElement('tr');
+      const td1 = document.createElement('td'); const b = document.createElement('b'); text(b, 'v' + r.version); td1.appendChild(b);
+      if (r.current) { const tag = document.createElement('span'); tag.className = 'tag'; tag.style.marginLeft = '6px'; text(tag, '当前'); td1.appendChild(tag); }
+      const td2 = document.createElement('td'); text(td2, r.versionCode || '-');
+      const td3 = document.createElement('td'); text(td3, 'coexist-' + r.build);
+      const td4 = document.createElement('td'); text(td4, r.time || '-');
+      const td5 = document.createElement('td'); text(td5, r.note || '');
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4); tr.appendChild(td5);
+      rel.appendChild(tr);
+    });
+  }
+
+  const hb = document.getElementById('history');
+  hb.innerHTML = '';
+  (hist || []).slice().reverse().slice(0, 12).forEach(h => {
+    const tr = document.createElement('tr');
+    [h.updated, h.code_lines, h.versions, h.feedback, h.tool_calls].forEach(v => {
+      const td = document.createElement('td'); text(td, v); tr.appendChild(td);
+    });
+    hb.appendChild(tr);
+  });
+
+  text(document.getElementById('updated'), s.updated);
+  text(document.getElementById('caliber'), Object.values(s.caliber || {}).join('\n'));
+}
+
+function load() {
+  fetch('dev_stats.json?t=' + Date.now())
+    .then(r => r.json())
+    .then(s => fetch('history.json?t=' + Date.now()).then(r => r.json()).then(h => render(s, h)))
+    .catch(() => render(DEFAULT_STATS, DEFAULT_HISTORY));
+}
+
+render(DEFAULT_STATS, DEFAULT_HISTORY);
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "updated": "2026-12-28 15:33",
+    "days": 1.1,
+    "active_days": 2,
+    "code_lines": "5,756",
+    "versions": 6,
+    "fix_rounds": "22",
+    "feedback": "54",
+    "tool_calls": "3,021"
+  }
+]
