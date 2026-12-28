@@ -45,7 +45,7 @@ python3 scripts/gen_stats.py \
   --workspace /workspace \
   --cb-dir ../../cb \
   --project-dir ../.. \
-  --session /root/.codebuddy/projects/workspace/2f8a7d30-9c21-4f0b-1da8-478c653e9000.jsonl \
+  --session /path/to/session.jsonl \
   --out .
 ```
 
