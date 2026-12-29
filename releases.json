@@ -181,7 +181,95 @@
     "build": 24,
     "apk": "SmartisanIconHub-1.2.25-coexist-24.apk",
     "time": "2026-12-28 17:30",
-    "note": "腾讯云图标源并行下载 + 候选样式选中框修复 + 云端互动/匿名设备标识/后台安全加固",
+    "note": "腾讯云图标源并行下载 + 候选样式选中框修复 + 云端互动/匿名设备标识/后台安全加固"
+  },
+  {
+    "version": "1.2.26",
+    "versionCode": 103,
+    "build": 25,
+    "apk": "SmartisanIconHub-1.2.26-coexist-25.apk",
+    "time": "2026-12-29 09:13",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.27",
+    "versionCode": 104,
+    "build": 26,
+    "apk": "SmartisanIconHub-1.2.27-coexist-26.apk",
+    "time": "2026-12-29 09:43",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.28",
+    "versionCode": 105,
+    "build": 27,
+    "apk": "SmartisanIconHub-1.2.28-coexist-27.apk",
+    "time": "2026-12-29 10:28",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.29",
+    "versionCode": 106,
+    "build": 28,
+    "apk": "SmartisanIconHub-1.2.29-coexist-28.apk",
+    "time": "2026-12-29 10:59",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.30",
+    "versionCode": 107,
+    "build": 29,
+    "apk": "SmartisanIconHub-1.2.30-coexist-29.apk",
+    "time": "2026-12-29 11:38",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.31",
+    "versionCode": 108,
+    "build": 30,
+    "apk": "SmartisanIconHub-1.2.31-coexist-30.apk",
+    "time": "2026-12-29 11:49",
+    "note": "迭代修复与稳定性优化（图标匹配/打包/候选样式）"
+  },
+  {
+    "version": "1.2.32",
+    "versionCode": 109,
+    "build": 31,
+    "apk": "SmartisanIconHub-1.2.32-coexist-31.apk",
+    "time": "2026-12-29 12:14",
+    "note": "应用图标页新增排序入口与底部排序面板（母版样式）"
+  },
+  {
+    "version": "1.2.33",
+    "versionCode": 110,
+    "build": 32,
+    "apk": "SmartisanIconHub-1.2.33-coexist-32.apk",
+    "time": "2026-12-29 12:54",
+    "note": "「支持开发者」页二次确认弹窗改为母版通知卡片；云端加固配套"
+  },
+  {
+    "version": "1.2.34",
+    "versionCode": 111,
+    "build": 33,
+    "apk": "SmartisanIconHub-1.2.34-coexist-33.apk",
+    "time": "2026-12-29 13:14",
+    "note": "图标源 jsDelivr/GitHub 优先回退腾讯云 + 证书固定 + 日志脱敏 + 本地维护提示"
+  },
+  {
+    "version": "1.2.35",
+    "versionCode": 112,
+    "build": 34,
+    "apk": "SmartisanIconHub-1.2.35-coexist-34.apk",
+    "time": "2026-12-29 13:19",
+    "note": "修复 1.2.34 启动崩溃（o.bN VerifyError）"
+  },
+  {
+    "version": "1.2.36",
+    "versionCode": 113,
+    "build": 35,
+    "apk": "SmartisanIconHub-1.2.36-coexist-35.apk",
+    "time": "2026-12-29 14:02",
+    "note": "移除绿色会员徽章；选中红框与勾角标同步；详情页按钮同步已设为；图标包仅打包当前选用图标并修复版本识别递增",
     "current": true
   }
 ]
