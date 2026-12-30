@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updated": "2026-12-29 14:04",
+  "updated": "2026-12-30 11:28",
   "source": "APK 构建产物 + cb/ 辅助源码 + 图标库索引 + CodeBuddy 开发会话记录（由 scripts/gen_stats.py 生成，可复现）",
   "project": "Smartisan Icon · 免费开源版",
   "repo": "https://github.com/ODDSTEP/Smartisan-original-launcher",
   "started_at": "2026-12-27 12:03",
-  "last_version": "1.2.36",
-  "days": 2.1,
-  "active_days": 3,
-  "code_lines": "10,085",
-  "versions": 18,
-  "fix_rounds": "34",
-  "feedback": "76",
-  "tool_calls": "5,392",
+  "last_version": "1.3.0",
+  "days": 3.0,
+  "active_days": 4,
+  "code_lines": "13,633",
+  "versions": 46,
+  "fix_rounds": "62",
+  "feedback": "105",
+  "tool_calls": "8,285",
   "extra": [
     {
       "label": "个 APK 构建",
-      "value": "34"
+      "value": "62"
     },
     {
       "label": "枚锤子官方图标",
@@ -24,11 +24,11 @@
     },
     {
       "label": "个修改 smali 文件",
-      "value": "53"
+      "value": "72"
     },
     {
       "label": "万字交流",
-      "value": "19.9"
+      "value": "26.7"
     }
   ],
   "daily": [
@@ -44,31 +44,37 @@
     },
     {
       "date": "2026-12-29",
+      "feedback": 29,
+      "tools": 3186
+    },
+    {
+      "date": "2026-12-30",
       "feedback": 17,
-      "tools": 2024
+      "tools": 1731
     }
   ],
-  "feedback_raw": 76,
-  "tool_calls_raw": 5392,
+  "feedback_raw": 105,
+  "tool_calls_raw": 8285,
   "active_list": [
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "chars": 198648,
-  "smali_files": 53,
+  "chars": 267385,
+  "smali_files": 72,
   "icon_count": 2245,
-  "last_build": 35,
+  "last_build": 64,
   "caliber": {
     "days": "首次需求沟通 2026-12-27 12:03 至本文件 updated 时刻",
-    "active_days": "有用户真实发言的自然日数（12-27 / 12-28 / 12-29）",
-    "code_lines": "cb/ 下 .java 辅助源码实测行数（wc -l 口径，当前 33 个文件 10,085 行；不含 smali 反编译主体）",
-    "versions": "APK 构建产物中出现过的 versionName 数量（v1.2.19 → v1.2.36，共 18 个；versionCode 96–113）",
-    "fix_rounds": "/workspace 中留存的 APK 构建总数（coexist-2 → coexist-35，共 34 个）",
+    "active_days": "有用户真实发言的自然日数（12-27 / 12-28 / 12-29 / 12-30）",
+    "code_lines": "cb/ 下 .java 辅助源码实测行数（wc -l 口径，当前 38 个文件 13,633 行；不含 smali 反编译主体）",
+    "versions": "APK 构建产物中出现过的 versionName 数量（v1.2.19 → v1.3.0，共 46 个；versionCode 96–141）",
+    "fix_rounds": "/workspace 中留存的 APK 构建总数（coexist-2 → coexist-64，共 62 个）",
     "feedback": "开发会话中项目期间用户真实发言条数（已剔除系统注入、任务通知、上下文压缩摘要，按前 120 字去重）",
     "tool_calls": "开发会话中项目开始后的工具调用（function_call）次数",
     "icons": "锤子官方图标库 ODDSTEP/smartisan-icons-v2 索引条目数（2,245 枚）",
-    "smali": "相对基线快照 decoded_before_v6 修改的 smali 文件数（53 个）",
+    "smali": "相对基线快照 decoded_before_v6 修改的 smali 文件数（72 个）",
     "note": "数字来自可复现静态统计，不估算、不冒充真机验证；更新数据时重新运行 scripts/gen_stats.py 即可。"
   }
 }
