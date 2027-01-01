@@ -493,7 +493,47 @@
     "build": 64,
     "apk": "SmartisanIconHub-1.3.0-coexist-64.apk",
     "time": "2026-12-30 11:26",
-    "note": "v1.3.0：汇总 1.2.37–1.2.63 全部更新；新增服务器安全公告；同步 GitHub 文档与开发铁律理解记忆",
+    "note": "v1.3.0：汇总 1.2.37–1.2.63 全部更新；新增服务器安全公告；同步 GitHub 文档与开发铁律理解记忆"
+  },
+  {
+    "version": "1.3.1",
+    "versionCode": 142,
+    "build": 65,
+    "apk": "SmartisanIconHub-1.3.1-coexist-65.apk",
+    "time": "2027-01-02 00:03",
+    "note": "v1.3.1：联系人候选清理与通讯录图标注入；图库选图标锁定当前应用；打包页实时进度；搜索按包名反查中文名"
+  },
+  {
+    "version": "1.3.2",
+    "versionCode": 143,
+    "build": 66,
+    "apk": "SmartisanIconHub-1.3.2-coexist-66.apk",
+    "time": "2027-01-02 00:43",
+    "note": "v1.3.2：铁律修复——图标包变化不再清空手动选用的图标，重扫后手动选择原样恢复"
+  },
+  {
+    "version": "1.3.3",
+    "versionCode": 144,
+    "build": 67,
+    "apk": "SmartisanIconHub-1.3.3-coexist-67.apk",
+    "time": "2027-01-02 01:42",
+    "note": "v1.3.3：电话与联系人显示/搜索；同包名优先与借用图标降级；新增隐藏样式；图标包来源徽章"
+  },
+  {
+    "version": "1.3.4",
+    "versionCode": 145,
+    "build": 68,
+    "apk": "SmartisanIconHub-1.3.4-coexist-68.apk",
+    "time": "2027-01-02 02:18",
+    "note": "v1.3.4：修复图库暂未同步永不恢复（缓存纠正只同步手动选择字段）；关于页版本号实时读取"
+  },
+  {
+    "version": "1.3.5",
+    "versionCode": 146,
+    "build": 69,
+    "apk": "SmartisanIconHub-1.3.5-coexist-69.apk",
+    "time": "2027-01-02 02:43",
+    "note": "v1.3.5：缓存版本升级自愈坏缓存；关于页版本文字上下间距像素级校准；状态「已发布」改「已收录」",
     "current": true
   }
 ]
